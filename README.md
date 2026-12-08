@@ -34,3 +34,5 @@ The gRPC call is written by hand over `node:http2` (see `src/assistant.js` and `
 ## License
 
 Apache-2.0 (see `LICENSE`). Third-party notices: `THIRD_PARTY_NOTICES.md`.
+
+Google Assistant and its logo are trademarks of Google LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Google LLC.

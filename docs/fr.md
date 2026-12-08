@@ -143,3 +143,5 @@ votre application → **Supprimer l’accès**.
 - **Accepté, mais aucune enceinte ne joue** : vérifiez Ne pas déranger, le compte Google (celui du
   foyer), le nom de la pièce, et essayez sans pièce. Sur une enceinte qui fait tourner Gemini, la
   diffusion peut recevoir une réponse au lieu d’être jouée (défaut de Google, hors de cette intégration).
+
+Google Assistant et son logo sont des marques de Google LLC. Cette intégration est non officielle, sans lien avec Google LLC ni approuvée par Google LLC.

@@ -80,3 +80,5 @@ limitations under the License.
 ## Runtime dependency
 
 `@gladysassistant/integration-sdk` (Apache-2.0), installed from npm.
+
+Google Assistant and its logo are trademarks of Google LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Google LLC.

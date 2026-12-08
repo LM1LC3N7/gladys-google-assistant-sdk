@@ -133,3 +133,5 @@ your app → **Remove access**.
 - **Accepted, but no speaker plays**: check Do not disturb, the Google account (the one of the home),
   the room name, and try an empty room. On a speaker that runs Gemini, the broadcast may be answered
   instead of played (Google bug, outside this integration).
+
+Google Assistant and its logo are trademarks of Google LLC. This integration is unofficial and is not affiliated with, endorsed or sponsored by Google LLC.

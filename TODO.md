@@ -50,6 +50,7 @@
   unreadable, never overwritten while unreadable; nothing waits on it beyond the 2 s at start.
 - Not a notification channel (`communication` type) in v1: a per-user channel would broadcast once per
   user to the same speakers.
+- 2026-12-08 — Logo: forbidden; Google's brand terms https://partnermarketinghub.withgoogle.com/brands/google/trademarks-and-terms/terms-and-conditions/ (redirect of about.google/brand-resource-center/) require approval of a Google permission request before any use of the Google Brand Features, and require a trademark notice 'of Google LLC' (holder read there); no logo placed, notice kept.
 
 ## Later
 
