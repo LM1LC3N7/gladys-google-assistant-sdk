@@ -1,6 +1,6 @@
 {
   "name": "gladys-google-assistant-sdk",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "private": true,
   "description": "Unofficial Google Assistant SDK integration for Gladys Assistant: broadcast a message on the Google speakers from a scene, with the user's own Google Cloud project.",
   "type": "module",
